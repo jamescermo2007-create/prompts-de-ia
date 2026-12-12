@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prompts-de-ia.pages.dev/sitemap.xml
+
+
